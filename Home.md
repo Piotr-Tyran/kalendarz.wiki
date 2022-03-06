@@ -1,0 +1,5 @@
+1. Skład grupy: Rafał Gałaj, Adrian Mazurek, Piotr Tyran.
+2. Temat: Kalendarz.
+3. Rodzaj aplikacji: webowa.
+4. Języki programowania i użyte technologie: Python + Flask/Django.
+5. Krótki opis funkcjonalności: TODO.
