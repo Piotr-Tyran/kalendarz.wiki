@@ -28,3 +28,8 @@ status,
 grupa,
 opis,
 zaproszenie.
+
+Przypomnienia:
+id,
+id-wydarzenia,
+czas_przed.
