@@ -26,4 +26,5 @@ id-wydarzenia,
 czy_może_edytować,
 status,
 grupa,
-opis.
+opis,
+zaproszenie.
