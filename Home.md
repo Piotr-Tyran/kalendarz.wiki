@@ -5,4 +5,4 @@
 5. Krótki opis funkcjonalności:
 - baza użytkowników + logowanie;
 - tworzenie wydarzeń, edytowanie, ustawiać datę i godzinę, zapraszać innych użytkowników;
-- 
+- przypomnienia (wybór kiedy i ile).
