@@ -3,6 +3,10 @@
 3. Rodzaj aplikacji: webowa.
 4. Języki programowania i użyte technologie: Python + Flask/Django.
 5. Krótki opis funkcjonalności:
-- baza użytkowników + logowanie;
-- tworzenie wydarzeń, edytowanie, ustawiać datę i godzinę, zapraszać innych użytkowników;
-- przypomnienia (wybór kiedy i ile).
+- baza użytkowników umożliwiająca logowanie;
+- tworzenie i edytowanie wydarzeń/zadań z datą rozpoczęcia i datą zakończenia wydarzenia;
+- zapraszanie innych użytkowników na wydarzenia;
+- informowanie o wydarzeniach osoby nie będące użytkownikiem aplikacji za pomocą wysyłania plików ics;
+- ustawianie przypomnień przed wydarzeniami;
+- podział wydarzeń na grupy tematyczne przez użytkownika;
+- określanie wydarzeń/zadań jako zrealizowane.
