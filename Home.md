@@ -9,4 +9,8 @@
 - informowanie o wydarzeniach osoby nie będące użytkownikiem aplikacji za pomocą wysyłania plików ics;
 - ustawianie przypomnień przed wydarzeniami;
 - podział wydarzeń na grupy tematyczne przez użytkownika;
-- określanie wydarzeń/zadań jako zrealizowane.
+- określanie wydarzeń/zadań jako zrealizowane
+- tworzenie spisu kontaktów;
+- wybór opcji live/video;
+- przy opcji live wybór sal konferencyjnych, w których mogłyby się odbywać spotkania;
+- utworzenie czatu pod danym wydarzeniem?;
