@@ -33,3 +33,9 @@ Przypomnienia:
 id,
 id-wydarzenia,
 czas_przed.
+
+Sale:
+id,
+nazwa,
+pojemność,
+czy_ma_rzutnik.
