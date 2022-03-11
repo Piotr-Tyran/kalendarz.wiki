@@ -2,12 +2,5 @@
 2. Temat: Kalendarz.
 3. Rodzaj aplikacji: webowa.
 4. Języki programowania i użyte technologie: Python + Flask.
-5. Krótki opis funkcjonalności:
-- baza użytkowników umożliwiająca logowanie;
-- tworzenie i edytowanie wydarzeń z datą rozpoczęcia i datą zakończenia wydarzenia;
-- zapraszanie innych użytkowników na wydarzenia;
-- informowanie o wydarzeniach osoby nie będące użytkownikiem aplikacji za pomocą wysyłania plików ics;
-- ustawianie przypomnień przed wydarzeniami;
-- podział wydarzeń na grupy tematyczne przez użytkownika;
-- możliwość ustawiania cykliczności wydarzeń;
-
+5. Krótki opis funkcjonalności.
+Nasza aplikacja będzie zawierała bazę użytkowników, umożliwiającą logowanie. Będzie możliwość tworzenia, usuwania i edytowania wydarzeń. Program będzie umożliwiał ustawianie daty rozpoczęcia i daty zakończenia wydarzenia. Zapewni funkcję zapraszania innych użytkowników do wydarzenia. Pozwoli informować osoby nie będące użytkownikiem aplikacji za pomocą wysyłania plików ics. Będzie możliwość ustawienia przypomnień przed wydarzeniami. Aplikacja umożliwi podział wydarzeń na grupy tematyczne ustawione przez użytkownika. Program pozwoli ustawiać wydarzenia cykliczne. Możliwość zmiany widoku pomiędzy np.: widokiem dnia, tygodnia czy miesiąca.
