@@ -1,5 +1,5 @@
 Użytkownicy:
-id,
+id (klucz główny),
 email,
 username,
 password,
@@ -7,7 +7,7 @@ nr_telefonu,
 grupy.
 
 Wydarzenia:
-id,
+id (klucz główny),
 nazwa,
 rok_start,
 miesiąc_start,
@@ -20,9 +20,9 @@ godzina_stop,
 typ.
 
 Użytkownik-wydarzenie:
-id,
-id-użytkownika,
-id-wydarzenia,
+id (klucz główny),
+id-użytkownika (klucz obcy),
+id-wydarzenia (klucz obcy),
 czy_może_edytować,
 status,
 grupa,
@@ -30,6 +30,6 @@ opis,
 zaproszenie.
 
 Przypomnienia:
-id,
-id-wydarzenia,
+id (klucz główny),
+id-wydarzenia (klucz obcy),
 czas_przed.
