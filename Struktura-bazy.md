@@ -1,35 +1,31 @@
 Użytkownicy:
-id (klucz główny),
-email,
-username,
-password,
-nr_telefonu,
-grupy.
+id (integer, klucz główny),
+nazwa (varchar, unique),
+email (varchar, unique),
+password (varchar - zahashowany).
 
 Wydarzenia:
-id (klucz główny),
-nazwa,
-rok_start,
-miesiąc_start,
-dzień_start,
-godzina_start,
-rok_stop,
-miesiąc_stop,
-dzień_stop,
-godzina_stop,
-typ.
+id (integer, klucz główny),
+nazwa (varchar),
+start (data),
+stop (data),
+typ (integer - typ wyliczeniowy w pythonie).
 
 Użytkownik-wydarzenie:
-id (klucz główny),
-id-użytkownika (klucz obcy),
-id-wydarzenia (klucz obcy),
-czy_może_edytować,
-status,
-grupa,
-opis,
-zaproszenie.
+id (integer - klucz główny),
+id-użytkownika (integer - klucz obcy),
+id-wydarzenia (integer - klucz obcy),
+czy_właściciel (boolean),
+czy_zakończone (boolean),
+opis (varchar),
+czy_zaakceptowane (boolean).
+
+Tagi:
+id (integer - klucz główny),
+id-użytkownik-wydarzenie (integer - klucz obcy),
+tag (varchar).
 
 Przypomnienia:
-id (klucz główny),
-id-wydarzenia (klucz obcy),
-czas_przed.
+id (integer - klucz główny),
+id-użytkownik-wydarzenie (integer - klucz obcy),
+czas_przed (data).
